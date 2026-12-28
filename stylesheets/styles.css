@@ -1,0 +1,369 @@
+:root {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    "Roboto",
+    "Oxygen",
+    "Ubuntu",
+    "Cantarell",
+    "Fira Sans",
+    "Droid Sans",
+    "Helvetica Neue",
+    "Segoe UI Emoji",
+    "Apple Color Emoji",
+    "Noto Color Emoji",
+    sans-serif;
+
+  --font-color: #c6d0f5;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #292c3c;
+  font-family: var(--font-family);
+
+  margin: 0;
+  padding: 0;
+}
+
+hr {
+  width: 100%;
+  display: block;
+  border-bottom: 1px solid #8caaee;
+}
+
+.text {
+  color: var(--font-color);
+}
+
+/* Titles */
+.main-title,
+.project-name {
+  text-decoration: underline 0.2rem #949cbb;
+  margin: 0;
+}
+
+h1.main-title {
+  font-size: clamp(1.5rem, 3vw, 3rem);
+}
+
+h2.project-name {
+  font-size: clamp(1.5rem, 2.5vw, 2.5rem);
+  text-align: center;
+  text-decoration: none;
+
+  padding-bottom: 2rem;
+  transition: color 0.3s ease;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #181b24;
+  padding: 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar ul {
+  list-style-type: none;
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+.nav-icon {
+  margin-right: 0.5rem;
+}
+
+.navbar a {
+  color: #8caaee;
+  text-decoration: none;
+  font-size: clamp(1rem, 2vw, 2rem);
+  font-weight: 600;
+  padding: 1rem 2rem;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+
+  text-decoration: underline 0.2rem #8caaee;
+  text-underline-offset: 0.5rem;
+}
+
+.navbar a:hover {
+  background-color: #303446;
+}
+
+/* Sections */
+.section {
+  background-color: #232634;
+  width: 90%;
+
+  padding-bottom: 1rem;
+
+  margin-top: 3rem;
+  margin-left: auto;
+  margin-right: auto;
+
+  scroll-margin-top: 10vh;
+}
+
+.section > div {
+  padding-top: 2rem;
+
+  margin-left: 2rem;
+  margin-right: 2rem;
+}
+
+.inline {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: clamp(0.5rem, 1vw, 1rem);
+  margin-left: clamp(0.5rem, 1vw, 1rem);
+}
+
+.highlight-badge {
+  background-color: #303446;
+  display: inline-block;
+  padding: 2px 8px; /* Adds breathing room on the sides */
+  border-radius: 6px; /* Smoothly rounds the corners of the badge */
+  font-weight: bold; /* Makes the experience number pop out */
+}
+
+/* Profile */
+.profile-pic {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  border: 5px solid #181b24;
+  display: inline-block;
+  margin-left: 5rem;
+}
+
+.profile-name {
+  font-size: clamp(2rem, 5vw, 5rem);
+  color: #e5c890;
+  -webkit-text-stroke: 5px #181b24;
+  paint-order: stroke fill;
+  margin: 0;
+}
+
+.profile-time {
+  font-size: clamp(1rem, 2vw, 2rem);
+  color: #949cbb;
+  -webkit-text-stroke: 5px #303446;
+  paint-order: stroke fill;
+  margin-top: 0.5rem;
+}
+
+.about-div {
+  padding-left: 5rem;
+  padding-right: 5rem;
+}
+
+.description {
+  font-size: clamp(0.75rem, 1.5vw, 1.5rem);
+  color: #949ab1;
+  font-weight: 600;
+  -webkit-text-stroke: 3px #303446;
+  paint-order: stroke fill;
+  margin-top: 0.5rem;
+}
+
+/* Projects */
+.projects-div {
+  padding-left: 5rem;
+  padding-right: 5rem;
+}
+
+.projects-container {
+  display: flex;
+  gap: 4rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+.personal-projects-container {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4rem;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+.personal-projects-container > article {
+  width: 100%;
+}
+
+.personal-projects-container .project-name {
+  width: calc(100% - 4rem);
+  margin-left: 2rem;
+  text-align: center;
+}
+
+.project-item {
+  display: flex;
+  flex-direction: column;
+  width: min(100%, 35rem);
+}
+
+.project-pic {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  border: 7px solid #303446;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+  margin-bottom: 1rem;
+}
+
+.project-vid {
+  display: block;
+  margin: 0 auto;
+  width: 25vw;
+  height: 25vh;
+  border-radius: 10px;
+  border: 7px solid #303446;
+  transition: transform 0.3s ease;
+  margin-bottom: 1rem;
+}
+
+.project-item a:hover .project-vid {
+  transform: scale(1.03);
+}
+
+.project-item a:active .project-vid {
+  transform: scale(0.98);
+}
+
+.project-item a:hover .project-pic {
+  transform: scale(1.03);
+}
+
+.project-item a:active .project-pic {
+  transform: scale(0.98);
+}
+
+.project-item a:hover .project-name {
+  color: #8caaee;
+}
+
+.project-item a:active .project-name {
+  color: var(--font-color);
+}
+
+.project-item a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.project-name {
+  font-size: clamp(1rem, 2.2vw, 1.75rem);
+  margin: 0;
+  text-align: center;
+}
+
+.project-name a {
+  color: #8caaee;
+  text-decoration: underline 0.2rem #8caaee;
+}
+
+/* Reviews */
+.reviews-div {
+  padding-left: 5rem;
+  padding-right: 5rem;
+}
+
+.reviews-container {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4rem;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+.review-top {
+  display: flex;
+  flex-direction: row;
+  margin-left: 5vw;
+}
+
+.review-bot {
+  display: flex;
+  flex-direction: row;
+  margin-left: 5vw;
+}
+
+.review-text {
+  align-self: flex-end;
+}
+
+.review-pic {
+  width: 15vw;
+  height: auto;
+}
+
+/* Contacts */
+.section#contacts {
+  padding-bottom: 5vh;
+  margin-bottom: 5vh;
+}
+
+.contacts-div {
+  padding-left: 5rem;
+  padding-right: 5rem;
+}
+
+.contact-item {
+  display: flex;
+  flex-direction: row;
+  margin-top: 2vh;
+}
+
+.contact-icon {
+  padding-top: 1rem;
+  height: 4vh;
+  width: auto;
+  color: #5865f2;
+}
+
+.contact-link {
+  color: var(--font-color);
+  text-decoration: none;
+  font-size: clamp(1rem, 2vw, 2rem);
+  font-weight: 600;
+  margin: 0.5rem 1rem;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+
+  text-decoration: underline 0.2rem var(--font-color);
+  text-underline-offset: 0.5rem;
+}
+
+.contact-link:hover {
+  background-color: #303446;
+  color: #8caaee;
+
+  text-decoration: underline 0.2rem #8caaee;
+}
+
+.contact-name {
+  font-size: clamp(1rem, 2vw, 2rem);
+  font-weight: 600;
+  padding: 1rem 2rem;
+}
