@@ -136,6 +136,7 @@ h2.project-name {
   padding: 2px 8px; /* Adds breathing room on the sides */
   border-radius: 6px; /* Smoothly rounds the corners of the badge */
   font-weight: bold; /* Makes the experience number pop out */
+  color: var(--font-color);
 }
 
 /* Profile */
@@ -146,6 +147,7 @@ h2.project-name {
   border: 5px solid #181b24;
   display: inline-block;
   margin-left: 5rem;
+  object-fit: cover;
 }
 
 .profile-name {

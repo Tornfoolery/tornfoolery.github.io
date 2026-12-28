@@ -8,9 +8,9 @@
     crossorigin="anonymous"
   ></script>
 
-  <script src="scripts/navbar.js" defer></script>
-  <script src="scripts/experience.js" defer></script>
-  <script src="scripts/clock.js" defer></script>
+  <script type="module" src="scripts/config.js"></script>
+  <script type="module" src="scripts/experience.js" defer></script>
+  <script type="module" src="scripts/clock.js" defer></script>
 </head>
 
 <body>
@@ -45,7 +45,9 @@
       <div>
         <h1 class="profile-name text">Tornfoolery</h1>
         <h2 class="profile-time text">
-          <span> Malaysia | GMT+8 | My Time: <span id="clock"></span> </span>
+          <span> Malaysia | GMT+8 | 
+            <span class="highlight-badge" >My Time: <span id="clock"></span> </span> 
+          </span>
         </h2>
       </div>
     </div>
@@ -54,11 +56,11 @@
       <h1 class="main-title text">About Me</h1>
       <h2 class="description">
         Wassup I'm Torn, I'm a Roblox developer with over
-        <span id="experience"></span> of experience. I specialize in back-end
+        <span class="highlight-badge" id="experience"></span> of experience. I specialize in back-end
         scripting but can still put out exceptional front-end work. I love
         coding and over the course of the few years I've been able to work on
         some pretty cool projects, along with contributing over
-        <span class="highlight-badge">150M+</span> visits across a few games,
+        <span class="highlight-badge" id="visits"></span> visits across a few games,
         check them out!
       </h2>
     </div>
@@ -246,6 +248,10 @@
           </div>
         </div>
       </div>
+
+      <h2 class="text description">
+        ( Will add real ones soon )
+      </h2>
     </div>
   </div>
 

@@ -1,4 +1,4 @@
-const timezone = parseInt("+8");
+import { timezone } from "./config.js";
 const tzDifference = timezone * 60 + new Date().getTimezoneOffset();
 const offset = tzDifference * 60 * 1000;
 
@@ -17,6 +17,7 @@ function updateClock() {
   const timeString = date.toLocaleString("en-US", {
     hour: "numeric",
     minute: "numeric",
+    second: 'numeric',
     hour12: true,
   });
 

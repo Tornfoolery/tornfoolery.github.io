@@ -1,5 +1,4 @@
-const startYear = 2019; 
-const startMonth = 12;
+import { startYear, startMonth, contributedVisits } from "./config.js";
 
 const startDate = new Date(startYear, startMonth);
 const today = new Date();
@@ -21,7 +20,12 @@ if (months > 0) {
 
 experienceText += '</span>';
 
-const profileElement = document.querySelector('#experience');
-if (profileElement) {
-    profileElement.innerHTML = experienceText;
+const experienceElement = document.querySelector('#experience');
+if (experienceElement) {
+    experienceElement.innerHTML = experienceText;
+}
+
+const visitsElement = document.querySelector('#visits');
+if (visitsElement) {
+    visitsElement.innerHTML = contributedVisits;
 }
